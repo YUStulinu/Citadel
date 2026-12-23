@@ -286,3 +286,7 @@ development dependencies are TypeScript and Node's type definitions.
 ## Licence
 
 MIT, see [LICENSE](LICENSE).
+
+---
+
+[Commit history](https://github.com/YUStulinu/Citadel/commits/main/) · [Contributors](https://github.com/YUStulinu/Citadel/graphs/contributors)
